@@ -1,0 +1,19 @@
+# Dependencies
+node_modules/
+
+# Environment
+.env
+
+# Build output
+dist/
+
+# Data example file for public repo
+!data/user-defaults.example.json
+
+# Response outputs (can be large)
+data/model-outputs/
+
+# User config overrides (not shipped)
+
+# Private local data (not published)
+data/
